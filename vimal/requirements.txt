@@ -1,0 +1,2 @@
+# Optional: PyPDF2 enables raw PDF text extraction in portfolio/source-extracts.txt.
+PyPDF2
